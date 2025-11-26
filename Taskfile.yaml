@@ -1,0 +1,22 @@
+version: '3'
+
+tasks:
+  build:
+    desc: "Скомпилировать программу"
+    cmds:
+      - gcc main.c -o program
+
+  run-server:
+    desc: "Запустить программу"
+    cmds:
+      - gcc main.c -o program && ./program
+
+  run-client:
+    desc: "Запустить программу"
+    cmds:
+      - gcc client.c -o program && ./program
+
+  clean:
+    desc: "Удалить скомпилированные файлы"
+    cmds:
+      - rm -f program
